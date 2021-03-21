@@ -1,4 +1,4 @@
-Welcome to the js_reduce_lesson wiki!
+# Welcome to the js_reduce_lesson wiki!
 
 There are two additional pages.
 
